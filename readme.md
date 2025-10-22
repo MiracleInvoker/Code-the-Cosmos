@@ -13,7 +13,7 @@ Below are the challenges that participants faced in their mission to reclaim the
 The Satellite has lost it's comms and trajectory. The first quest you face is to locate the satellite in the vastness of space and here's the details that will help you find the lost vehicle. When you do notice something about the numbers maybe they'll lead you to the Satellite's address.
 
 *   **[Challenge File](https://drive.google.com/file/d/1XKVa7hdO4NjaLAWfNCkF6pONUnVdCQSR/view?usp=drive_link)**
-*   **[Write-up](./Level%200/README.md)**
+*   **[Write-up](./Level%200/readme.md)**
 
 ---
 
@@ -21,7 +21,7 @@ The Satellite has lost it's comms and trajectory. The first quest you face is to
 The Satellite was observing a certain constellation, within each of it's stars hides what was captured for humans, before the invasion. The captain hid that information with one word each encoded in a star. Retain the information for humans and progress your way further to rescuing the Satellite.
 
 *   **Port:** `5500`
-*   **[Write-up](./Level%201/README.md)**
+*   **[Write-up](./Level%201/readme.md)**
 
 ---
 
@@ -29,7 +29,7 @@ The Satellite was observing a certain constellation, within each of it's stars h
 While Drifting into the depths of the heavens, the camera's modules captured a magnificent image. What define the Pillars of Creation for the eyes might overlay something readable to the mind. When you find it You'll Know where to go next.
 
 *   **[Challenge File](https://drive.google.com/file/d/1T1A2uSPy9Vhb-K68gALQ72c8WNGW4Jtj/view?usp=sharing)**
-*   **[Write-up](./Level%202/README.md)**
+*   **[Write-up](./Level%202/readme.md)**
 
 ---
 
@@ -37,7 +37,7 @@ While Drifting into the depths of the heavens, the camera's modules captured a m
 Trying to connect to the satellite we sent an audio signal to it's receivers, It's transmitters are programmed to send back the information codex ( The Crucial Information ) modulated over the carrier. Decode the signal to understand what the Satellite is trying to communicate to you. Modulated Frequency: 4400
 
 *   **[Challenge Files](https://drive.google.com/drive/folders/1n5GSg0usDXJs4clOFLM0TPosxDKZlOya)**
-*   **[Write-up](./Level%203/README.md)**
+*   **[Write-up](./Level%203/readme.md)**
 
 ---
 
@@ -45,7 +45,7 @@ Trying to connect to the satellite we sent an audio signal to it's receivers, It
 The satellite is in a ghastly state, all crew members are dead and so far the only interface you have been communicating with the Threat Response Protocol of the Satellite's Operating System. There's still one probe of the station flying by, which can restore the systems and gather information from the satellite in order to gain the master control. Dock the probe to the satellite and enter the next phrase.
 
 *   **Port:** `6001`
-*   **[Write-up](./Level%204/README.md)**
+*   **[Write-up](./Level%204/readme.md)**
 
 ---
 
@@ -54,7 +54,7 @@ When you entered the Satellite you found the last running software on the server
 
 *   **Port:** `6500`
 *   **[Challenge File](https://drive.google.com/file/d/1UtnlVIuvP41TyKRW3RRb-af4EGA9RHKn/view)**
-*   **[Write-up](./Level%205/README.md)**
+*   **[Write-up](./Level%205/readme.md)**
 
 ---
 
@@ -62,7 +62,7 @@ When you entered the Satellite you found the last running software on the server
 This is the final door that locks your way into the master control of the satellite, Get into the shell, throw in the numbers, speak machine and Code The Cosmos.
 
 *   **Port:** `7000`
-*   **[Write-up](./Level%206/README.md)**
+*   **[Write-up](./Level%206/readme.md)**
 
 ---
 
